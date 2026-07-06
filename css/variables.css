@@ -1,0 +1,32 @@
+/* css/variables.css */
+:root {
+    /* Paleta Asignada */
+    --color-principal: #465F73; /* Azul acero */
+    --color-secundario: #C2D7E5; /* Azul niebla */
+    --color-acento: #CBE3D5; /* Verde menta */
+    --color-fondo-alternativo: #D8D6E7; /* Lavanda gris */
+    
+    /* Colores extra de utilidad */
+    --color-fondo-base: #F8F9FA;
+    --color-texto: #212529;
+    --color-texto-blanco: #FFFFFF;
+}
+
+/* Clases utilitarias de color generadas con las variables */
+.color-principal-texto { color: var(--color-principal) !important; }
+.color-acento-texto { color: var(--color-principal) !important; /* Usado oscuro para contraste */ }
+.bg-principal { background-color: var(--color-principal) !important; }
+.bg-fondo-secundario { background-color: var(--color-secundario) !important; }
+.bg-fondo-alternativo { background-color: var(--color-fondo-alternativo) !important; }
+
+.btn-principal {
+    background-color: var(--color-principal);
+    color: var(--color-texto-blanco);
+    border: none;
+    transition: background-color 0.3s;
+}
+
+.btn-principal:hover {
+    background-color: var(--color-secundario);
+    color: var(--color-texto);
+}

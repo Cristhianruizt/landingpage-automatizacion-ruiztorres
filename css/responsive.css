@@ -1,0 +1,50 @@
+/* css/responsive.css */
+
+/* =========================================
+   Media Query para Tableta (min-width: 768px)
+   ========================================= */
+@media (min-width: 768px) {
+    /* Hero */
+    .hero-section {
+        padding: 5rem 0;
+    }
+    .hero-section h1 {
+        font-size: 3rem;
+    }
+    
+    /* Servicios */
+    .servicios-grid {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    /* Carrusel */
+    .img-carrusel {
+        height: 450px;
+    }
+}
+
+/* =========================================
+   Media Query para Escritorio (min-width: 992px)
+   ========================================= */
+@media (min-width: 992px) {
+    /* Hero */
+    .hero-section {
+        padding: 7rem 0;
+    }
+    .hero-section h1 {
+        font-size: 3.5rem;
+    }
+    
+    /* Navegación */
+    .navbar-nav .nav-link {
+        font-size: 1.1rem;
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    /* Carrusel */
+    .img-carrusel {
+        height: 550px;
+    }
+}

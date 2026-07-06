@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartBuild Solutions | Automatización de Edificios</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <header class="bg-light sticky-top shadow-sm">
+        <nav class="navbar navbar-expand-lg navbar-light container">
+            <a class="navbar-brand d-flex align-items-center color-principal-texto fw-bold" href="#">
+                <img src="img/logo.png" alt="Logotipo SmartBuild Solutions" width="40" class="me-2">
+                SmartBuild
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion"
+                aria-controls="menuNavegacion" aria-expanded="false" aria-label="Menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuNavegacion">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section d-flex align-items-center text-center text-md-start">
+            <div class="container">
+                <div class="row align-items-center">
+                    <article class="col-12 col-md-6 mb-4 mb-md-0">
+                        <h1 class="display-4 fw-bold">El Futuro de los Edificios Inteligentes</h1>
+                        <p class="lead">Soluciones empresariales para el control de iluminación, climatización y
+                            eficiencia energética.</p>
+                        <a href="#contacto" class="btn btn-principal btn-lg">Solicitar Cotización</a>
+                    </article>
+                    <article class="col-12 col-md-6">
+                        <img src="img/hero-edificio.jpg" alt="Edificio corporativo moderno con automatización"
+                            class="img-fluid rounded shadow">
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="nosotros" class="py-5 bg-fondo-alternativo">
+            <div class="container">
+                <div class="row text-center">
+                    <div class="col-12">
+                        <h2 class="mb-4 color-principal-texto">¿Quiénes Somos?</h2>
+                        <p class="mx-auto lead" style="max-width: 800px;">
+                            En <strong>SmartBuild Solutions</strong> integramos tecnología avanzada para optimizar
+                            infraestructuras. Nos dirigimos a corporativos, hospitales y hoteles, resolviendo problemas
+                            de alto consumo energético y falta de control centralizado mediante automatización
+                            inteligente.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicios" class="py-5 container">
+            <h2 class="text-center mb-5 color-principal-texto">Nuestros Servicios</h2>
+            <div class="row g-4 servicios-grid">
+                <article class="col-12 col-md-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body text-center">
+                            <i class="bi bi-lightbulb icon-servicio mb-3 d-block color-acento-texto"></i>
+                            <h3 class="h5 card-title">Control de Iluminación</h3>
+                            <p class="card-text">Sistemas inteligentes que ajustan la luz según la ocupación y la luz
+                                natural, reduciendo costos energéticos.</p>
+                        </div>
+                    </div>
+                </article>
+                <article class="col-12 col-md-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body text-center">
+                            <i class="bi bi-snow icon-servicio mb-3 d-block color-acento-texto"></i>
+                            <h3 class="h5 card-title">Climatización Automática</h3>
+                            <p class="card-text">Regulación precisa de temperatura y ventilación con sensores HVAC de
+                                última generación.</p>
+                        </div>
+                    </div>
+                </article>
+                <article class="col-12 col-md-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body text-center">
+                            <i class="bi bi-shield-check icon-servicio mb-3 d-block color-acento-texto"></i>
+                            <h3 class="h5 card-title">Seguridad Integrada</h3>
+                            <p class="card-text">Control de accesos y vigilancia centralizada accesible remotamente vía
+                                Wi-Fi.</p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="proyectos" class="py-5 bg-fondo-secundario text-dark">
+            <div class="container">
+                <h2 class="text-center mb-5">Proyectos Destacados</h2>
+
+                <div id="carruselProyectos" class="carousel slide shadow rounded overflow-hidden"
+                    data-bs-ride="carousel">
+
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carruselProyectos" data-bs-slide-to="0" class="active"
+                            aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carruselProyectos" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carruselProyectos" data-bs-slide-to="2"
+                            aria-label="Slide 3"></button>
+                        <button type="button" data-bs-target="#carruselProyectos" data-bs-slide-to="3"
+                            aria-label="Slide 4"></button>
+                    </div>
+
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="img/proyecto-corporativo.jpg" class="d-block w-100 img-carrusel"
+                                alt="Automatización en oficinas corporativas">
+                            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-3">
+                                <h4>Torre Corporativa Central</h4>
+                                <p>Implementación total de control de consumo energético y Wi-Fi estructural.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/servicio-iluminacion.jpg" class="d-block w-100 img-carrusel"
+                                alt="Control de Iluminación Inteligente">
+                            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-3">
+                                <h4>Edificio Luminis</h4>
+                                <p>Optimización del 45% en consumo gracias a nuestro sistema de iluminación adaptativa.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/servicio-climatizacion.jpg" class="d-block w-100 img-carrusel"
+                                alt="Sistema de Climatización HVAC">
+                            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-3">
+                                <h4>Complejo Hospitalario Sur</h4>
+                                <p>Control térmico automatizado 24/7 en todas las áreas críticas.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/servicio-seguridad.jpg" class="d-block w-100 img-carrusel"
+                                alt="Seguridad y Control de Accesos">
+                            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-3">
+                                <h4>Centro Logístico Industrial</h4>
+                                <p>Seguridad integral y monitoreo centralizado con acceso biométrico interconectado.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carruselProyectos"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Anterior</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carruselProyectos"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Siguiente</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-principal text-white">
+            <div class="container">
+                <div class="row text-center">
+                    <article class="col-12 col-md-4 mb-3 mb-md-0">
+                        <i class="bi bi-building display-4 mb-2"></i>
+                        <h3 class="h2 fw-bold">+150</h3>
+                        <p>Edificios Automatizados</p>
+                    </article>
+                    <article class="col-12 col-md-4 mb-3 mb-md-0">
+                        <i class="bi bi-lightning display-4 mb-2"></i>
+                        <h3 class="h2 fw-bold">40%</h3>
+                        <p>Ahorro Energético Promedio</p>
+                    </article>
+                    <article class="col-12 col-md-4">
+                        <i class="bi bi-emoji-smile display-4 mb-2"></i>
+                        <h3 class="h2 fw-bold">99%</h3>
+                        <p>Clientes Satisfechos</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 container">
+            <h2 class="text-center mb-5 color-principal-texto">Lo que dicen nuestros clientes</h2>
+            <div class="row g-4">
+                <article class="col-12 col-md-6">
+                    <div class="card h-100 bg-light border-0 p-3">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-person-circle fs-1 me-3 color-acento-texto"></i>
+                            <div>
+                                <h4 class="h6 mb-0">Laura Gómez</h4>
+                                <small class="text-muted">Gerente de Operaciones, Hotel Vistas</small>
+                            </div>
+                        </div>
+                        <p class="mb-0">"La integración de los sensores de climatización y automatización de cuartos
+                            redujo nuestros costos radicalmente sin sacrificar el confort del huésped."</p>
+                    </div>
+                </article>
+                <article class="col-12 col-md-6">
+                    <div class="card h-100 bg-light border-0 p-3">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-person-circle fs-1 me-3 color-acento-texto"></i>
+                            <div>
+                                <h4 class="h6 mb-0">Carlos Andrade</h4>
+                                <small class="text-muted">Director de Seguridad Industrial</small>
+                            </div>
+                        </div>
+                        <p class="mb-0">"El control centralizado desde una única interfaz ha modernizado nuestro centro
+                            logístico. El soporte de SmartBuild es impecable."</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="contacto" class="py-5 bg-fondo-alternativo">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-12 col-lg-8 text-center mb-4">
+                        <h2 class="color-principal-texto">Transforma tu edificio hoy</h2>
+                        <p>Solicita una auditoría de consumo energético o cotiza nuestros sistemas de automatización.
+                        </p>
+                    </div>
+                    <div class="col-12 col-md-8 col-lg-6">
+                        <form class="card p-4 shadow-sm border-0">
+                            <div class="mb-3">
+                                <label for="nombre" class="form-label">Nombre completo</label>
+                                <input type="text" class="form-control" id="nombre" placeholder="Ej. Ana Pérez">
+                            </div>
+                            <div class="mb-3">
+                                <label for="correo" class="form-label">Correo electrónico</label>
+                                <input type="email" class="form-control" id="correo" placeholder="correo@empresa.com">
+                            </div>
+                            <div class="mb-3">
+                                <label for="servicio" class="form-label">Servicio de interés</label>
+                                <select class="form-select" id="servicio">
+                                    <option selected>Elige una opción...</option>
+                                    <option value="1">Control de Iluminación</option>
+                                    <option value="2">Climatización</option>
+                                    <option value="3">Seguridad</option>
+                                    <option value="4">Soluciones Integrales</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label for="mensaje" class="form-label">Mensaje</label>
+                                <textarea class="form-control" id="mensaje" rows="3"
+                                    placeholder="Detalles de tu requerimiento"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-principal w-100">Solicitar Información</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white py-4 mt-auto">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-4 mb-3">
+                    <h5 class="fw-bold"><i class="bi bi-building"></i> SmartBuild Solutions</h5>
+                    <p class="small text-white-50">Expertos en edificios inteligentes y eficiencia energética.</p>
+                </div>
+                <div class="col-12 col-md-4 mb-3">
+                    <h5 class="fw-bold">Contacto</h5>
+                    <ul class="list-unstyled small text-white-50">
+                        <li><i class="bi bi-geo-alt me-2"></i> Av. Tecnológica 450, Quito</li>
+                        <li><i class="bi bi-envelope me-2"></i> contacto@smartbuild.com</li>
+                        <li><i class="bi bi-telephone me-2"></i> +593 99 123 4567</li>
+                        <li><i class="bi bi-clock me-2"></i> Lunes - Viernes: 08:00 - 18:00</li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-4 mb-3 text-md-end">
+                    <h5 class="fw-bold">Síguenos</h5>
+                    <a href="#" class="text-white me-2 fs-5"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="text-white me-2 fs-5"><i class="bi bi-linkedin"></i></a>
+                    <a href="#" class="text-white fs-5"><i class="bi bi-instagram"></i></a>
+                </div>
+            </div>
+            <hr class="border-secondary">
+            <div class="text-center small text-white-50">
+                &copy; 2026 SmartBuild Solutions. Todos los derechos reservados. Desarrollado por Cristhian Wilson Ruiz
+                Torres.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

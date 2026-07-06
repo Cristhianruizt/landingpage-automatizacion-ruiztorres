@@ -1,0 +1,47 @@
+/* css/estilos.css */
+
+/* Estilos generales (Mobile First) */
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: var(--color-texto);
+    background-color: var(--color-fondo-base);
+    line-height: 1.6;
+}
+
+/* Hero Section */
+.hero-section {
+    padding: 3rem 0;
+    background: linear-gradient(to bottom, var(--color-secundario), var(--color-fondo-base));
+}
+
+.hero-section h1 {
+    font-size: 2rem; /* Tamaño móvil */
+}
+
+/* Iconos de Servicios */
+.icon-servicio {
+    font-size: 3rem;
+    color: var(--color-principal);
+}
+
+/* Tarjetas */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+/* Ajustes de imágenes */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Ajuste de imágenes para el Carrusel (Mobile First) */
+.img-carrusel {
+    height: 300px; /* Fija una altura uniforme para todas las fotos */
+    object-fit: cover; /* Recorta los bordes sobrantes sin aplastar la imagen */
+    object-position: center; /* Mantiene centrado el punto focal de la foto */
+}
